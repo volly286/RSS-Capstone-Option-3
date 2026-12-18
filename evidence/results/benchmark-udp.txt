@@ -1,0 +1,13 @@
+
+BASELINE UDP
+Messages received: 500
+Mean payload size: 118.54 bytes
+Mean end-to-end latency: 203.900 us
+Median end-to-end latency: 201.300 us
+
+AUTHENTICATED UDP
+Messages received: 500
+Mean payload size: 194.51 bytes
+Mean end-to-end latency: 255.041 us
+Median end-to-end latency: 249.100 us
+Mean HMAC verification: 44700.202 ns

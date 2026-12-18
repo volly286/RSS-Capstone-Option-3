@@ -1,0 +1,13 @@
+Messages measured: 500
+
+MESSAGE SIZE
+Baseline: mean=76.662 bytes, median=77.000 bytes
+Authenticated: mean=152.662 bytes, median=153.000 bytes
+Added bytes: 76.00
+
+PROCESSING TIME
+Baseline parse: mean=5716.000 ns, median=4800.000 ns
+Authenticated parse + verify: mean=21627.000 ns, median=19200.000 ns
+HMAC verification only: mean=13874.602 ns, median=12300.000 ns
+
+All authenticated messages verified successfully.

@@ -1,0 +1,6 @@
+PROVISIONING SUCCESS
+Devices provisioned: 100
+Key size: 256 bits per device
+Unique keys: 100
+File permissions: 600
+Output: keys/provisioning_demo_100.json

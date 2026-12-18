@@ -1,0 +1,10 @@
+Starting UDP security test vectors...
+PASS: sensor_A status=accepted reason=None
+PASS: sensor_B status=accepted reason=None
+PASS: unknown status=rejected reason=invalid_hmac
+PASS: unknown status=rejected reason=invalid_hmac
+PASS: unknown status=rejected reason=invalid_hmac
+PASS: unknown status=rejected reason=replayed_or_old_sequence
+PASS: unknown status=rejected reason=stale_timestamp
+
+ALL 7 TEST VECTORS PASSED

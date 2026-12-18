@@ -1,0 +1,10 @@
+Starting repeatable test vectors: A=13, B=8
+PASS: device=sensor_A status=accepted reason=None
+PASS: device=sensor_B status=accepted reason=None
+PASS: device=sensor_A status=rejected reason=invalid_hmac
+PASS: device=sensor_A status=rejected reason=invalid_hmac
+PASS: device=sensor_A status=rejected reason=invalid_hmac
+PASS: device=sensor_A status=rejected reason=replayed_or_old_sequence
+PASS: device=sensor_A status=rejected reason=stale_timestamp
+
+ALL 7 TEST VECTORS PASSED
