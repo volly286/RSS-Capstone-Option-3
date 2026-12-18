@@ -395,5 +395,3 @@ If the report or evidence files are changed after the ZIP archive is created, re
 - [ ] Report PDF and Evidence ZIP checked.
 
 ---
-
-**End of README.**
