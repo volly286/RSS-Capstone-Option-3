@@ -1,0 +1,5 @@
+<!-- Paste the localfile block INSIDE the existing ossec_config in the Wazuh 4.x manager. -->
+<localfile>
+  <log_format>json</log_format>
+  <location>/var/log/suricata-sdwn/eve.json</location>
+</localfile>

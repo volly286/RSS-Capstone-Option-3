@@ -1,0 +1,17 @@
+<!-- Wazuh 4.14 local rules. Confirm parent 86601 on your own manager. -->
+<group name="sdwn_lab,">
+  <rule id="100100" level="10">
+    <if_sid>86601</if_sid>
+    <field name="alert.signature_id">^1000001$</field>
+    <field name="src_ip" type="pcre2">^10\.0\.0\.1$</field>
+    <field name="dest_ip" type="pcre2">^10\.0\.0\.2$</field>
+    <field name="dest_port">^22$</field>
+    <field name="proto">^TCP$</field>
+    <description>SDWN lab SSH quarantine candidate from $(src_ip)</description>
+  </rule>
+  <rule id="100101" level="7">
+    <if_sid>86601</if_sid>
+    <field name="alert.signature_id">^1000002$</field>
+    <description>SDWN lab SYN burst outside SSH from $(src_ip)</description>
+  </rule>
+</group>
