@@ -1,0 +1,10 @@
+nohup: ignoring input
+GATEWAY READY on 127.0.0.1:56830
+{"application_anomaly": false, "device": "sensor_A", "seq": 13, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 23.5, "ts": 1797611822.017}
+{"application_anomaly": false, "device": "sensor_B", "seq": 8, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 23.5, "ts": 1797611822.07}
+{"device": "sensor_A", "reason": "invalid_hmac", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611822.122}
+{"device": "sensor_A", "reason": "invalid_hmac", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611822.174}
+{"device": "sensor_A", "reason": "invalid_hmac", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611822.225}
+{"device": "sensor_A", "reason": "replayed_or_old_sequence", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611822.277}
+{"device": "sensor_A", "reason": "stale_timestamp", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611822.328}
+{"device": "sensor_A", "reason": "invalid_timestamp", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611824.599}

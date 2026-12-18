@@ -1,0 +1,59 @@
+{"application_anomaly": false, "device": "sensor_A", "seq": 1, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 23.5, "ts": 1797609599.793}
+{"application_anomaly": false, "device": "sensor_A", "seq": 2, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 23.5, "ts": 1797609599.993}
+{"application_anomaly": false, "device": "sensor_A", "seq": 3, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 23.5, "ts": 1797609600.193}
+{"application_anomaly": false, "device": "sensor_B", "seq": 1, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 24.5, "ts": 1797609600.476}
+{"application_anomaly": false, "device": "sensor_B", "seq": 2, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 24.5, "ts": 1797609600.677}
+{"application_anomaly": false, "device": "sensor_B", "seq": 3, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 24.5, "ts": 1797609600.877}
+{"reason": "replayed_or_old_sequence", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797609640.696}
+{"reason": "stale_timestamp", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797609671.912}
+{"reason": "invalid_hmac", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797609711.047}
+{"reason": "invalid_hmac", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797609739.274}
+{"reason": "invalid_hmac", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797609773.769}
+{"reason": "replayed_or_old_sequence", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797609896.764}
+{"reason": "replayed_or_old_sequence", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797609954.697}
+{"application_anomaly": false, "device": "sensor_A", "seq": 4, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 23.5, "ts": 1797610065.877}
+{"application_anomaly": false, "device": "sensor_A", "seq": 5, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 23.5, "ts": 1797610455.817}
+{"application_anomaly": false, "device": "sensor_B", "seq": 4, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 23.5, "ts": 1797610455.87}
+{"reason": "invalid_hmac", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797610455.921}
+{"reason": "invalid_hmac", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797610455.972}
+{"reason": "invalid_hmac", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797610456.023}
+{"reason": "replayed_or_old_sequence", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797610456.074}
+{"reason": "stale_timestamp", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797610456.125}
+{"application_anomaly": false, "device": "sensor_A", "seq": 6, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 23.5, "ts": 1797610584.041}
+{"application_anomaly": false, "device": "sensor_B", "seq": 5, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 23.5, "ts": 1797610584.093}
+{"device": "sensor_A", "reason": "invalid_hmac", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797610584.144}
+{"device": "sensor_A", "reason": "invalid_hmac", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797610584.195}
+{"device": "sensor_A", "reason": "invalid_hmac", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797610584.246}
+{"device": "sensor_A", "reason": "replayed_or_old_sequence", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797610584.297}
+{"device": "sensor_A", "reason": "stale_timestamp", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797610584.348}
+{"application_anomaly": false, "device": "sensor_A", "seq": 7, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 23.5, "ts": 1797611141.648}
+{"device": "sensor_A", "reason": "replayed_or_old_sequence", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611175.126}
+{"device": "sensor_A", "reason": "invalid_timestamp", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611398.429}
+{"device": "sensor_A", "reason": "invalid_timestamp", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611424.051}
+{"application_anomaly": false, "device": "sensor_A", "seq": 8, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 23.5, "ts": 1797611477.53}
+{"application_anomaly": false, "device": "sensor_B", "seq": 6, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 23.5, "ts": 1797611477.582}
+{"device": "sensor_A", "reason": "invalid_hmac", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611477.634}
+{"device": "sensor_A", "reason": "invalid_hmac", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611477.686}
+{"device": "sensor_A", "reason": "invalid_hmac", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611477.737}
+{"device": "sensor_A", "reason": "replayed_or_old_sequence", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611477.788}
+{"device": "sensor_A", "reason": "stale_timestamp", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611477.84}
+{"device": "sensor_A", "reason": "invalid_timestamp", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611477.95}
+{"application_anomaly": false, "device": "sensor_A", "seq": 9, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 23.5, "ts": 1797611640.928}
+{"application_anomaly": false, "device": "sensor_A", "seq": 10, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 23.5, "ts": 1797611641.132}
+{"application_anomaly": false, "device": "sensor_A", "seq": 11, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 23.5, "ts": 1797611641.333}
+{"application_anomaly": false, "device": "sensor_A", "seq": 12, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 23.5, "ts": 1797611646.74}
+{"application_anomaly": false, "device": "sensor_B", "seq": 7, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 23.5, "ts": 1797611646.746}
+{"device": "sensor_A", "reason": "invalid_hmac", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611646.806}
+{"device": "sensor_A", "reason": "invalid_hmac", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611646.811}
+{"device": "sensor_A", "reason": "invalid_hmac", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611646.863}
+{"device": "sensor_A", "reason": "replayed_or_old_sequence", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611646.868}
+{"device": "sensor_A", "reason": "stale_timestamp", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611646.923}
+{"device": "sensor_A", "reason": "invalid_timestamp", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611652.578}
+{"application_anomaly": false, "device": "sensor_A", "seq": 13, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 23.5, "ts": 1797611822.017}
+{"application_anomaly": false, "device": "sensor_B", "seq": 8, "src_ip": "127.0.0.1", "status": "accepted", "temp_c": 23.5, "ts": 1797611822.07}
+{"device": "sensor_A", "reason": "invalid_hmac", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611822.122}
+{"device": "sensor_A", "reason": "invalid_hmac", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611822.174}
+{"device": "sensor_A", "reason": "invalid_hmac", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611822.225}
+{"device": "sensor_A", "reason": "replayed_or_old_sequence", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611822.277}
+{"device": "sensor_A", "reason": "stale_timestamp", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611822.328}
+{"device": "sensor_A", "reason": "invalid_timestamp", "src_ip": "127.0.0.1", "status": "rejected", "ts": 1797611824.599}
